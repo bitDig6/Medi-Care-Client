@@ -5,6 +5,7 @@ import Infos from './Infos/Infos';
 import Reviews from './Reviews/Reviews';
 import ExpertDoctors from './ExpertDoctors/ExpertDoctors';
 import Contact from './Contact/Contact';
+import Services from './Services/Services';
 
 const Home = () => {
     useDynamicTitle('Home');
@@ -13,6 +14,7 @@ const Home = () => {
         <div className='min-h-screen'>
             <Banner></Banner>
             <main className='max-w-screen-xl mx-auto'>
+                <Services></Services>
                 <Infos></Infos>
                 <Reviews></Reviews>
                 <ExpertDoctors></ExpertDoctors>
